@@ -4,23 +4,37 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Marshal Takavinga | Cloud &amp; Enterprise Architect</title>
-  <meta name="description" content="Portfolio of Marshal Takavinga — vendor-neutral multi-cloud and enterprise architect, GWU MS in Information Systems Technology." />
+  <meta name="description" content="Marshal Takavinga: vendor-neutral multi-cloud and enterprise architect (Azure, AWS, TOGAF, unified communications, AI). MS Information Systems Technology, GWU." />
+  <link rel="canonical" href="https://marshaltakavinga.github.io/" />
+  <meta name="author" content="Marshal Takavinga" />
+  <meta name="theme-color" content="#07111f" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marshaltakavinga.github.io/" />
+  <meta property="og:title" content="Marshal Takavinga | Cloud &amp; Enterprise Architect" />
+  <meta property="og:description" content="Vendor-neutral multi-cloud and enterprise architect: Azure, AWS, TOGAF, unified communications and AI." />
+  <meta property="og:image" content="https://marshaltakavinga.github.io/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://marshaltakavinga.github.io/og-image.png" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Marshal Takavinga","jobTitle":"Cloud & Enterprise Architect","url":"https://marshaltakavinga.github.io/","alumniOf":"The George Washington University","sameAs":["https://www.linkedin.com/in/marshaltakavinga/","https://github.com/MarshalTakavinga"]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --navy-900: #07111f;
-      --navy-800: #0b1a2e;
-      --navy-700: #12263f;
-      --navy-600: #1b3555;
-      --teal: #2dd4bf;
-      --teal-dim: #14b8a6;
-      --sky: #38bdf8;
-      --text: #e6edf5;
-      --muted: #9fb0c4;
-      --card: rgba(18, 38, 63, 0.65);
-      --border: rgba(45, 212, 191, 0.18);
+      --navy-900: #0a1020;
+      --navy-800: #0e1628;
+      --navy-700: #152238;
+      --navy-600: #1e3150;
+      --teal: #2cc9b0;
+      --teal-dim: #1fa792;
+      --sky: #5aa9f0;
+      --text: #e8edf5;
+      --muted: #94a3b8;
+      --card: rgba(17, 27, 47, 0.82);
+      --border: rgba(148, 163, 184, 0.14);
       --radius: 16px;
       --nav-h: 68px;
     }
@@ -252,6 +266,60 @@
     #toTop.show { opacity: 1; pointer-events: auto; }
     #toTop:hover { transform: translateY(-3px); }
 
+    /* ---------- Line icons ---------- */
+    .ico { width: 22px; height: 22px; stroke: currentColor; fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .card-icon, .exp .icon, .cert .badge, .beyond .emoji { color: var(--teal); }
+    .cert .badge { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(45,212,191,.12); font-size: 0; }
+    .exp .icon, .beyond .emoji { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: rgba(45,212,191,.12); }
+    .exp .icon .ico, .beyond .emoji .ico { width: 24px; height: 24px; }
+
+    /* ---------- Academic projects ---------- */
+    .subhead { display: flex; align-items: baseline; gap: 1rem; margin: 4rem 0 1.5rem; }
+    .subhead h3 { font-size: 1.35rem; }
+    .subhead span { color: var(--muted); font-size: .9rem; }
+    .grid.compact { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.1rem; }
+    .grid.compact .card { padding: 1.3rem; gap: .55rem; }
+    .grid.compact .card h3 { font-size: 1.05rem; }
+    .grid.compact .card p { font-size: .88rem; }
+    .grid.compact .card-icon { width: 36px; height: 36px; }
+    .card-link { display: inline-flex; align-items: center; gap: .35rem; }
+    .card-link .ico { width: 16px; height: 16px; }
+    .card.featured { border-color: rgba(45,212,191,.45); background: linear-gradient(160deg, rgba(45,212,191,.10), var(--card)); }
+    .flag { font-size: .7rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--navy-900); background: var(--teal); padding: .2rem .55rem; border-radius: 999px; }
+
+    /* ---------- Currently strip ---------- */
+    .currently { margin-top: 3rem; display: flex; flex-wrap: wrap; gap: .8rem 2rem; padding: 1.4rem 1.8rem; border-radius: var(--radius); background: var(--card); border: 1px solid var(--border); }
+    .currently b { color: var(--teal); font-family: "Space Grotesk"; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; margin-right: .5rem; }
+    .currently span { color: var(--text); font-size: .95rem; }
+
+    /* ---------- Refined professional theme ---------- */
+    body {
+      background-color: var(--navy-900);
+      background-image: radial-gradient(rgba(148,163,184,.06) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+    section:nth-of-type(even) {
+      background: linear-gradient(180deg, rgba(21,34,56,.55), rgba(10,16,32,.35));
+      border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);
+    }
+    #hero canvas { opacity: .55; }
+    .hero-glow { background: radial-gradient(circle, rgba(44,201,176,.13), transparent 65%); }
+    #hero::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 160px; background: linear-gradient(transparent, var(--navy-900)); z-index: 0; pointer-events: none; }
+    .btn-primary { box-shadow: 0 6px 18px rgba(44,201,176,.18); }
+    .btn-primary:hover { box-shadow: 0 10px 26px rgba(44,201,176,.28); }
+    .card, .exp, .cert, .stat { box-shadow: 0 1px 0 rgba(255,255,255,.03) inset, 0 10px 30px rgba(2,6,23,.25); }
+    .card:hover, .exp:hover { border-color: rgba(44,201,176,.35); }
+    .tag { background: rgba(148,163,184,.08); color: #cbd5e1; border-color: rgba(148,163,184,.18); }
+    .cert { background: var(--card); }
+    .cert::after { background: rgba(44,201,176,.06); }
+    .exp::before { opacity: .8; }
+    .avatar-wrap::before { opacity: .45; filter: blur(6px); }
+    .eyebrow { background: rgba(44,201,176,.07); border-color: rgba(44,201,176,.28); }
+    .grid.featured-grid { grid-template-columns: repeat(2, 1fr); }
+    .grid.compact { grid-template-columns: repeat(3, 1fr); }
+    @media (max-width: 860px) { .grid.featured-grid, .grid.compact { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .grid.featured-grid, .grid.compact { grid-template-columns: 1fr; } }
+
     /* ---------- Responsive ---------- */
     @media (max-width: 860px) {
       .hamburger { display: block; }
@@ -279,6 +347,7 @@
   </style>
 </head>
 <body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-cloud" viewBox="0 0 24 24"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></symbol><symbol id="i-landmark" viewBox="0 0 24 24"><path d="M3 22h18"/><path d="M6 18v-7"/><path d="M10 18v-7"/><path d="M14 18v-7"/><path d="M18 18v-7"/><path d="M12 2 20 7H4z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><path d="M12 19v3"/></symbol><symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M15 2v2M15 20v2M2 15h2M2 9h2M20 15h2M20 9h2M9 2v2M9 20v2"/></symbol><symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></symbol><symbol id="i-database" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></symbol><symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><path d="M12 20h.01"/></symbol><symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol><symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol><symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-trending" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol><symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol></svg>
 
   <!-- ===== Sticky navigation ===== -->
   <nav id="navbar" aria-label="Main navigation">
@@ -320,9 +389,7 @@
       <div class="container about-grid">
         <div class="avatar-wrap reveal">
           <div class="avatar">
-            <!-- To use a photo: put profile.jpg in this folder and replace the span below with
-                 <img src="profile.jpg" alt="Portrait of Marshal Takavinga"> -->
-            <span class="initials" aria-label="Marshal Takavinga initials">MT</span>
+            <img src="profile.jpg" alt="Portrait of Marshal Takavinga" width="640" height="640" loading="eager" />
           </div>
         </div>
         <div class="about-text reveal">
@@ -347,10 +414,10 @@
         <h2 class="section-title reveal">Areas of expertise</h2>
         <p class="section-intro reveal">Four domains I bring together, from the network and voice layer up to enterprise strategy.</p>
         <div class="exp-grid">
-          <div class="exp reveal"><div class="icon">☁️</div><h3>Cloud Architecture</h3><p>Designing secure, highly available, multi-region solutions on Microsoft Azure and AWS.</p><div class="tags"><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Multi-cloud</span><span class="tag">HA / DR</span></div></div>
-          <div class="exp reveal"><div class="icon">🏛️</div><h3>Enterprise Architecture</h3><p>Aligning technology with business strategy using TOGAF ADM, capability maps and target-state roadmaps, increasingly with AI.</p><div class="tags"><span class="tag">TOGAF</span><span class="tag">Roadmaps</span><span class="tag">Governance</span><span class="tag">AI strategy</span></div></div>
-          <div class="exp reveal highlight"><div class="icon">📞</div><h3>Unified Communications &amp; Contact Center</h3><p>VoIP and collaboration platforms from on-premises call control to cloud contact centers, so customers and teams can always connect.</p><div class="tags"><span class="tag">VoIP / SIP</span><span class="tag">Cisco CUCM</span><span class="tag">Jabber</span><span class="tag">Webex</span><span class="tag">Genesys Cloud CX</span><span class="tag">CCaaS</span></div></div>
-          <div class="exp reveal"><div class="icon">🛡️</div><h3>Networking &amp; Security</h3><p>Enterprise routing, SD-WAN and security, the foundation every cloud and voice service depends on.</p><div class="tags"><span class="tag">BGP / OSPF</span><span class="tag">SD-WAN</span><span class="tag">FortiGate</span><span class="tag">Cisco ISE</span></div></div>
+          <div class="exp reveal"><div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg></div><h3>Cloud Architecture</h3><p>Designing secure, highly available, multi-region solutions on Microsoft Azure and AWS.</p><div class="tags"><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Multi-cloud</span><span class="tag">HA / DR</span></div></div>
+          <div class="exp reveal"><div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg></div><h3>Enterprise Architecture</h3><p>Aligning technology with business strategy using TOGAF ADM, capability maps and target-state roadmaps, increasingly with AI.</p><div class="tags"><span class="tag">TOGAF</span><span class="tag">Roadmaps</span><span class="tag">Governance</span><span class="tag">AI strategy</span></div></div>
+          <div class="exp reveal highlight"><div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Unified Communications &amp; Contact Center</h3><p>VoIP and collaboration platforms from on-premises call control to cloud contact centers, so customers and teams can always connect.</p><div class="tags"><span class="tag">VoIP / SIP</span><span class="tag">Cisco CUCM</span><span class="tag">Jabber</span><span class="tag">Webex</span><span class="tag">Genesys Cloud CX</span><span class="tag">CCaaS</span></div></div>
+          <div class="exp reveal"><div class="icon"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Networking &amp; Security</h3><p>Enterprise routing, SD-WAN and security, the foundation every cloud and voice service depends on.</p><div class="tags"><span class="tag">BGP / OSPF</span><span class="tag">SD-WAN</span><span class="tag">FortiGate</span><span class="tag">Cisco ISE</span></div></div>
         </div>
       </div>
     </section>
@@ -359,66 +426,70 @@
     <section id="projects">
       <div class="container">
         <p class="section-label reveal">Selected work</p>
-        <h2 class="section-title reveal">Projects I'm proud of</h2>
-        <p class="section-intro reveal">A mix of architecture practice, AI engineering and graduate coursework. Each one taught me something about turning messy requirements into clear designs.</p>
-        <div class="grid">
-          <article class="card reveal">
-            <div class="card-top"><div class="card-icon">🏦</div><span class="card-cat">Enterprise Architecture</span></div>
+        <h2 class="section-title reveal">Selected projects</h2>
+        <p class="section-intro reveal">Architecture practice and AI engineering first, followed by graduate coursework. Each one shows how I turn complex requirements into clear, defensible designs.</p>
+        <div class="grid featured-grid">
+          <article class="card reveal featured">
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg></div><span class="flag">Featured case study</span></div>
             <h3>Meridian Trust Bank: TOGAF ADM Case Study</h3>
             <p>A full TOGAF ADM portfolio for a fictional bank: Architecture Vision, Statement of Architecture Work, Capability Map, Risk Register, RTM, Compliance Review and a Vendor RFP. Framed around Basel III/IV, FedNow and CFPB requirements.</p>
             <div class="tags"><span class="tag">TOGAF ADM</span><span class="tag">Python / matplotlib</span><span class="tag">Excel modelling</span><span class="tag">Banking regulation</span></div>
+            <a class="card-link" href="case-studies/meridian-trust-bank.html">Read the case study <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">🎙️</div><span class="card-cat">Agentic AI</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-mic"/></svg></div><span class="card-cat">Agentic AI</span></div>
             <h3>Agentic Voice AI</h3>
             <p>An open-source voice agent experiment exploring how LLM-driven agents can listen, reason and act through tools. Built to understand agent loops, tool calling and the architecture behind conversational AI.</p>
             <div class="tags"><span class="tag">Python</span><span class="tag">LLMs</span><span class="tag">Agents</span><span class="tag">MIT License</span></div>
-            <a class="card-link" href="https://github.com/MarshalTakavinga/Agentic-Voice-AI" target="_blank" rel="noopener">View on GitHub →</a>
+            <a class="card-link" href="https://github.com/MarshalTakavinga/Agentic-Voice-AI" target="_blank" rel="noopener">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">🧠</div><span class="card-cat">EA + AI</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-cpu"/></svg></div><span class="card-cat">EA + AI</span></div>
             <h3>Enterprise Architecture + AI Projects</h3>
             <p>A growing collection of projects that apply AI to architecture work, including AI target-state definitions for ERP systems and stakeholder analysis across the architecture landscape.</p>
             <div class="tags"><span class="tag">Python</span><span class="tag">RAG</span><span class="tag">Generative AI</span><span class="tag">TOGAF</span></div>
-            <a class="card-link" href="https://github.com/MarshalTakavinga/Enterprise-Architecture-AI" target="_blank" rel="noopener">View on GitHub →</a>
+            <a class="card-link" href="https://github.com/MarshalTakavinga/Enterprise-Architecture-AI" target="_blank" rel="noopener">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">☁️</div><span class="card-cat">Cloud Architecture</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg></div><span class="card-cat">Cloud Architecture</span></div>
             <h3>Multi-Region Cloud Architecture</h3>
             <p>Hands-on designs for highly available, multi-region workloads built while preparing for AWS Professional certification, covering global content delivery, cross-region replication and globally distributed databases.</p>
             <div class="tags"><span class="tag">AWS</span><span class="tag">CloudFront</span><span class="tag">S3 CRR</span><span class="tag">DynamoDB Global Tables</span></div>
-            <a class="card-link" href="https://github.com/MarshalTakavinga/Cloud-Architecture" target="_blank" rel="noopener">View on GitHub →</a>
+            <a class="card-link" href="https://github.com/MarshalTakavinga/Cloud-Architecture" target="_blank" rel="noopener">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
+        </div>
+        <div class="subhead reveal"><h3>Academic projects</h3><span>George Washington University · MS Information Systems Technology</span></div>
+        <div class="grid compact">
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">🎧</div><span class="card-cat">Analytics · GWU</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg></div><span class="card-cat">Analytics · GWU</span></div>
             <h3>Spotify Web &amp; Social Analytics</h3>
             <p>A group analytics report on Spotify using statistical analysis, a correlation matrix and a classification model with confusion-matrix evaluation, presented in a clean greyscale visual style.</p>
             <div class="tags"><span class="tag">Statistics</span><span class="tag">Classification</span><span class="tag">Data visualization</span></div>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">🏥</div><span class="card-cat">Databases · GWU</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-activity"/></svg></div><span class="card-cat">Databases · GWU</span></div>
             <h3>SAIS Hospital Appointment System</h3>
             <p>A relational database for scheduling hospital appointments, designed as a team for a Temple University Hospital scenario, from requirements to ERD to working DDL.</p>
             <div class="tags"><span class="tag">MySQL</span><span class="tag">ERD</span><span class="tag">Normalization</span><span class="tag">Teamwork</span></div>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">🚌</div><span class="card-cat">Databases · GWU</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-database"/></svg></div><span class="card-cat">Databases · GWU</span></div>
             <h3>QuickBus Database Normalization</h3>
             <p>Took a messy transit dataset from functional dependency diagrams through 3NF to an ERD and a working MySQL schema with DDL and DML scripts.</p>
             <div class="tags"><span class="tag">MySQL</span><span class="tag">3NF</span><span class="tag">SQL</span></div>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">📡</div><span class="card-cat">Emerging Tech · GWU</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-wifi"/></svg></div><span class="card-cat">Emerging Tech · GWU</span></div>
             <h3>Wi-Fi 8 Multi-AP Coordination Research</h3>
             <p>Group research on Multi-Access Point Coordination (MAPC) in IEEE 802.11bn, covering how coordinated access points improve reliability, plus the governance and ethics of the technology.</p>
             <div class="tags"><span class="tag">IEEE 802.11bn</span><span class="tag">Networking</span><span class="tag">Tech policy</span></div>
           </article>
           <article class="card reveal">
-            <div class="card-top"><div class="card-icon">💊</div><span class="card-cat">Web Development · GWU</span></div>
+            <div class="card-top"><div class="card-icon"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></div><span class="card-cat">Web Development · GWU</span></div>
             <h3>GW Pharmacy Web Project</h3>
             <p>A web application built for the MSIT web development course, practising front-end structure, interactivity with JavaScript and clean UI layout.</p>
             <div class="tags"><span class="tag">JavaScript</span><span class="tag">HTML</span><span class="tag">CSS</span></div>
-            <a class="card-link" href="https://github.com/MarshalTakavinga/GW-Phamarcy-Project" target="_blank" rel="noopener">View on GitHub →</a>
+            <a class="card-link" href="https://github.com/MarshalTakavinga/GW-Phamarcy-Project" target="_blank" rel="noopener">View on GitHub <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </article>
         </div>
       </div>
@@ -431,17 +502,16 @@
         <h2 class="section-title reveal">Certifications</h2>
         <p class="section-intro reveal">Vendor-neutral by design: certified across Microsoft Azure and AWS, with a networking, security and collaboration foundation from Cisco and Genesys, and an enterprise architecture framework on the way.</p>
         <div class="cert-row">
-          <div class="cert reveal"><div class="badge">🔷</div><h3>Microsoft Certified: Azure Solutions Architect Expert</h3><p class="issuer">Microsoft · Issued Aug 2026</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">🔷</div><h3>Microsoft Certified: Azure Administrator Associate</h3><p class="issuer">Microsoft · Issued Jul 2026</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">🟧</div><h3>AWS Certified Solutions Architect – Professional</h3><p class="issuer">Amazon Web Services · Issued May 2026</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">🎧</div><h3>Genesys Cloud: Professional Certification</h3><p class="issuer">Genesys · Issued Jan 2026</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">🛡️</div><h3>Cisco Certified Specialist – Security Core</h3><p class="issuer">Cisco · Issued Mar 2025</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">🐍</div><h3>Python Essentials 1</h3><p class="issuer">Cisco Networking Academy · Issued Nov 2023</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">📞</div><h3>CCNP Collaboration</h3><p class="issuer">Cisco · Issued Dec 2022 · Renewed Mar 2025</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">📞</div><h3>Cisco Certified Specialist – Collaboration Core</h3><p class="issuer">Cisco · Issued Oct 2022 · Renewed Mar 2025</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">☁️</div><h3>Cisco Certified Specialist – Collaboration Cloud &amp; Edge Implementation</h3><p class="issuer">Cisco · Issued Dec 2022 · Renewed Mar 2025</p><span class="status">✔ Active</span></div>
-          <div class="cert reveal"><div class="badge">💬</div><h3>Webex Control Hub</h3><p class="issuer">Cisco · Issued Apr 2023 · Expired Apr 2025</p><span class="status expired">Expired</span></div>
-          <div class="cert reveal"><div class="badge">🏛️</div><h3>TOGAF Enterprise Architecture</h3><p class="issuer">The Open Group · Currently studying</p><span class="status progress">◔ In progress</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg></div><h3>Microsoft Certified: Azure Solutions Architect Expert</h3><p class="issuer">Microsoft · Issued Aug 2026</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg></div><h3>Microsoft Certified: Azure Administrator Associate</h3><p class="issuer">Microsoft · Issued Jul 2026</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-cloud"/></svg></div><h3>AWS Certified Solutions Architect – Professional</h3><p class="issuer">Amazon Web Services · Issued May 2026</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-headset"/></svg></div><h3>Genesys Cloud: Professional Certification</h3><p class="issuer">Genesys · Issued Jan 2026</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-shield"/></svg></div><h3>Cisco Certified Specialist – Security Core</h3><p class="issuer">Cisco · Issued Mar 2025</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></div><h3>Python Essentials 1</h3><p class="issuer">Cisco Networking Academy · Issued Nov 2023</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>CCNP Collaboration</h3><p class="issuer">Cisco · Issued Dec 2022 · Renewed Mar 2025</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg></div><h3>Cisco Certified Specialist – Collaboration Core</h3><p class="issuer">Cisco · Issued Oct 2022 · Renewed Mar 2025</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-message"/></svg></div><h3>Cisco Certified Specialist – Collaboration Cloud &amp; Edge Implementation</h3><p class="issuer">Cisco · Issued Dec 2022 · Renewed Mar 2025</p><span class="status">● Active</span></div>
+          <div class="cert reveal"><div class="badge"><svg class="ico" aria-hidden="true"><use href="#i-landmark"/></svg></div><h3>TOGAF Enterprise Architecture</h3><p class="issuer">The Open Group · Currently studying</p><span class="status progress">● In progress</span></div>
         </div>
       </div>
     </section>
@@ -468,12 +538,12 @@
         <h2 class="section-title reveal">What else drives me</h2>
         <p class="section-intro reveal">Architecture is ultimately about business value, so my curiosity naturally spills into how companies are built and funded.</p>
         <div class="beyond-grid">
-          <div class="beyond reveal"><div class="emoji">🚀</div><h3>Entrepreneurship</h3><p>Startups, business models and what it takes to build something from nothing.</p></div>
-          <div class="beyond reveal"><div class="emoji">💹</div><h3>Venture financing</h3><p>Cap tables, funding rounds and investment pitches. I enjoyed my New Venture Financing course a lot.</p></div>
-          <div class="beyond reveal"><div class="emoji">📚</div><h3>Financial literacy</h3><p>Understanding money well, and helping the people around me do the same.</p></div>
-          <div class="beyond reveal"><div class="emoji">🤝</div><h3>Helping others grow</h3><p>Reviewing resumes, portfolios and study plans for friends who are breaking into tech.</p></div>
+          <div class="beyond reveal"><div class="emoji"><svg class="ico" aria-hidden="true"><use href="#i-trending"/></svg></div><h3>Entrepreneurship</h3><p>Startups, business models and what it takes to build something from nothing.</p></div>
+          <div class="beyond reveal"><div class="emoji"><svg class="ico" aria-hidden="true"><use href="#i-briefcase"/></svg></div><h3>Venture financing</h3><p>Cap tables, funding rounds and investment pitches. I enjoyed my New Venture Financing course a lot.</p></div>
+          <div class="beyond reveal"><div class="emoji"><svg class="ico" aria-hidden="true"><use href="#i-book"/></svg></div><h3>Financial literacy</h3><p>Understanding money well, and helping the people around me do the same.</p></div>
+          <div class="beyond reveal"><div class="emoji"><svg class="ico" aria-hidden="true"><use href="#i-users"/></svg></div><h3>Helping others grow</h3><p>Reviewing resumes, portfolios and study plans for friends who are breaking into tech.</p></div>
         </div>
-        <blockquote class="reveal">"Good architecture is the art of making the complex feel inevitable."<cite>A principle I try to design by</cite></blockquote>
+        <div class="currently reveal"><span><b>Now</b>Completing my MS at GWU</span><span><b>Next</b>TOGAF certification</span><span><b>Seeking</b>Enterprise &amp; Cloud Architect roles</span></div>
       </div>
     </section>
 
@@ -556,11 +626,11 @@
           const dx = nodes[i].x - nodes[j].x, dy = nodes[i].y - nodes[j].y;
           const d = Math.hypot(dx, dy);
           if (d < 130) {
-            ctx.strokeStyle = `rgba(45,212,191,${0.18 * (1 - d / 130)})`;
+            ctx.strokeStyle = `rgba(44,201,176,${0.14 * (1 - d / 130)})`;
             ctx.beginPath(); ctx.moveTo(nodes[i].x, nodes[i].y); ctx.lineTo(nodes[j].x, nodes[j].y); ctx.stroke();
           }
         }
-        ctx.fillStyle = "rgba(56,189,248,.55)";
+        ctx.fillStyle = "rgba(90,169,240,.45)";
         ctx.beginPath(); ctx.arc(nodes[i].x, nodes[i].y, 1.8, 0, Math.PI * 2); ctx.fill();
       }
       if (!reduceMotion) requestAnimationFrame(draw);
