@@ -152,6 +152,20 @@
     .stat b { display: block; font-family: "Space Grotesk"; font-size: 1.6rem; color: var(--teal); }
     .stat small { color: var(--muted); font-size: .8rem; }
 
+    /* ---------- Expertise ---------- */
+    .exp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.4rem; }
+    .exp {
+      position: relative; padding: 1.8rem 1.5rem; border-radius: var(--radius);
+      background: var(--card); border: 1px solid var(--border); overflow: hidden;
+      transition: transform .3s, border-color .3s;
+    }
+    .exp:hover { transform: translateY(-5px); border-color: rgba(45,212,191,.5); }
+    .exp::before { content: ""; position: absolute; left: 0; top: 0; height: 3px; width: 100%; background: linear-gradient(90deg, var(--teal), var(--sky)); }
+    .exp .icon { font-size: 1.8rem; }
+    .exp h3 { font-size: 1.15rem; margin: .7rem 0 .4rem; }
+    .exp p { color: var(--muted); font-size: .92rem; margin-bottom: .9rem; }
+    .exp.highlight { background: linear-gradient(160deg, rgba(45,212,191,.12), var(--card)); }
+
     /* ---------- Cards / Projects ---------- */
     .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 1.5rem; }
     .card {
@@ -273,6 +287,7 @@
       <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks"><span></span></button>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about">About</a></li>
+        <li><a href="#expertise">Expertise</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#certifications">Certifications</a></li>
         <li><a href="#journey">Journey</a></li>
@@ -290,7 +305,7 @@
       <p class="eyebrow">Open to Enterprise Architect roles</p>
       <h1>Hi, I'm <span class="grad">Marshal Takavinga</span></h1>
       <p class="typed-line">I design <span class="typed" id="typed"></span><span class="cursor" aria-hidden="true"></span></p>
-      <p class="hero-sub">A vendor-neutral, multi-cloud architect who started out building networks and now connects business strategy, cloud platforms and AI into architectures that last.</p>
+      <p class="hero-sub">A vendor-neutral, multi-cloud architect who started out building networks and voice systems and now connects business strategy, cloud, unified communications and AI into architectures that last.</p>
       <div class="btn-row">
         <a href="#projects" class="btn btn-primary">View my work</a>
         <a href="https://github.com/MarshalTakavinga" target="_blank" rel="noopener" class="btn btn-ghost">GitHub profile</a>
@@ -314,13 +329,28 @@
           <p class="section-label">About me</p>
           <h2 class="section-title">From routing packets to architecting enterprises</h2>
           <p>I'm <strong>Marshal Takavinga</strong> ("Marshy"), a cloud and enterprise architecture professional completing a <strong>Master's in Information Systems Technology at The George Washington University</strong>.</p>
-          <p>My career began in network engineering at Zakher Marine International and Ezelink Telecoms, working hands-on with FortiGate firewalls, BGP/OSPF routing and SD-WAN. That foundation shapes how I design today: secure, resilient and grounded in how systems actually behave.</p>
+          <p>My career began in network engineering at Zakher Marine International and Ezelink Telecoms, working hands-on with FortiGate firewalls, BGP/OSPF routing and SD-WAN, alongside VoIP and unified communications. I went on to earn CCNP Collaboration (Cisco CUCM, Jabber and Webex) and the Genesys Cloud Professional certification for cloud contact centers. That foundation shapes how I design today: secure, resilient and grounded in how systems actually behave.</p>
           <p>I hold the <strong>Azure Solutions Architect Expert</strong>, <strong>Azure Administrator</strong> and <strong>AWS Solutions Architect – Professional</strong> certifications, alongside Cisco and Genesys credentials, and I'm pursuing <strong>TOGAF</strong>. I'm most interested in where enterprise architecture meets generative and agentic AI.</p>
           <div class="stats">
             <div class="stat"><b>10</b><small>Industry certifications</small></div>
             <div class="stat"><b>8</b><small>TOGAF artifacts in one case study</small></div>
             <div class="stat"><b>MS</b><small>GWU, Info Systems Tech</small></div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Expertise ===== -->
+    <section id="expertise">
+      <div class="container">
+        <p class="section-label reveal">What I do</p>
+        <h2 class="section-title reveal">Areas of expertise</h2>
+        <p class="section-intro reveal">Four domains I bring together, from the network and voice layer up to enterprise strategy.</p>
+        <div class="exp-grid">
+          <div class="exp reveal"><div class="icon">☁️</div><h3>Cloud Architecture</h3><p>Designing secure, highly available, multi-region solutions on Microsoft Azure and AWS.</p><div class="tags"><span class="tag">Azure</span><span class="tag">AWS</span><span class="tag">Multi-cloud</span><span class="tag">HA / DR</span></div></div>
+          <div class="exp reveal"><div class="icon">🏛️</div><h3>Enterprise Architecture</h3><p>Aligning technology with business strategy using TOGAF ADM, capability maps and target-state roadmaps, increasingly with AI.</p><div class="tags"><span class="tag">TOGAF</span><span class="tag">Roadmaps</span><span class="tag">Governance</span><span class="tag">AI strategy</span></div></div>
+          <div class="exp reveal highlight"><div class="icon">📞</div><h3>Unified Communications &amp; Contact Center</h3><p>VoIP and collaboration platforms from on-premises call control to cloud contact centers, so customers and teams can always connect.</p><div class="tags"><span class="tag">VoIP / SIP</span><span class="tag">Cisco CUCM</span><span class="tag">Jabber</span><span class="tag">Webex</span><span class="tag">Genesys Cloud CX</span><span class="tag">CCaaS</span></div></div>
+          <div class="exp reveal"><div class="icon">🛡️</div><h3>Networking &amp; Security</h3><p>Enterprise routing, SD-WAN and security, the foundation every cloud and voice service depends on.</p><div class="tags"><span class="tag">BGP / OSPF</span><span class="tag">SD-WAN</span><span class="tag">FortiGate</span><span class="tag">Cisco ISE</span></div></div>
         </div>
       </div>
     </section>
@@ -424,6 +454,7 @@
         <div class="timeline">
           <div class="t-item reveal"><span class="when">Foundations</span><h3>Network Engineer, Ezelink Telecoms</h3><p>Learned the fundamentals of how networks are built, routed and kept running for customers.</p></div>
           <div class="t-item reveal"><span class="when">Hands-on scale</span><h3>Network Engineer, Zakher Marine International</h3><p>Ran enterprise networking for a marine operator: FortiGate security, BGP/OSPF routing and SD-WAN across sites.</p></div>
+          <div class="t-item reveal"><span class="when">Voice &amp; collaboration</span><h3>CCNP Collaboration &amp; Genesys Cloud</h3><p>Specialised in VoIP and unified communications with Cisco CUCM, Jabber and Webex, then moved into cloud contact centers with Genesys Cloud CX.</p></div>
           <div class="t-item reveal"><span class="when">Going cloud</span><h3>Azure Expert &amp; AWS Professional</h3><p>Moved up the stack into cloud solution architecture across both major hyperscalers.</p></div>
           <div class="t-item reveal"><span class="when">Now</span><h3>MS Information Systems Technology, GWU</h3><p>Studying databases, security, cloud, innovation and generative AI, and working toward TOGAF certification and Enterprise Architect roles.</p></div>
         </div>
@@ -484,7 +515,7 @@
     document.getElementById("year").textContent = new Date().getFullYear();
 
     // ----- Typed hero animation -----
-    const words = ["multi-cloud architectures.", "secure enterprise networks.", "AI-ready enterprises.", "TOGAF-aligned roadmaps."];
+    const words = ["multi-cloud architectures.", "secure enterprise networks.", "VoIP & contact-center platforms.", "AI-ready enterprises.", "TOGAF-aligned roadmaps."];
     const typedEl = document.getElementById("typed");
     let w = 0, c = 0, deleting = false;
     function typeLoop() {
